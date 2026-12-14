@@ -343,6 +343,6 @@
 	<xi:include href="../editions/Abraham-Mercks_Wienn.xml" />
 	<xi:include href="../editions/Abraham-Todten_Bruderschaft.xml" />
 	<xi:include href="../editions/Abraham-Todten_Capelle.xml" />
-	<xi:include href="../index/output/abacus-index_persnames.xml" />
-	<xi:include href="../index/output/abacus-index_placenames.xml" />
+	<xi:include href="../index/abacus-index_persnames.xml" />
+	<xi:include href="../index/abacus-index_placenames.xml" />
 </teiCorpus>
