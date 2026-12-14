@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="../schema/abacus.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/abacus.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/abacus.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <teiCorpus xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude">
 	<teiHeader>
 		<fileDesc>
@@ -7,20 +8,23 @@
 				<title level="a">Corpus-Metadaten und -Index</title>
 				<title level="m">ABaC:us – Austrian Baroque Corpus</title>
 				<respStmt>
-					<resp>herausgegeben von</resp>
-						<name>Ulrike Czeitschner</name>
-						<name>Claudia Resch</name>
+					<resp xml:lang="de">herausgegeben von</resp>
+					<name>Ulrike Czeitschner</name>
+					<name>Claudia Resch</name>
 				</respStmt>
 				<respStmt>
-					<resp>unter Mitarbeit von</resp>
-						<name>Barbara Krautgartner</name>
-						<name>Eva Wohlfarter</name>
-						<name>Daniel Elsner</name>
-						<name>Christian Lendl</name>
+					<resp xml:lang="de">unter Mitarbeit von</resp>
+					<name>Barbara Krautgartner</name>
+					<name>Eva Wohlfarter</name>
+					<name>Daniel Elsner</name>
+					<name>Christian Lendl</name>
 				</respStmt>
 			</titleStmt>
 			<editionStmt>
-				<edition>Revidierte Neuauflage (<date when="2026">2026</date>)</edition>
+				<edition>Revidierte Neuauflage <date when="2026">2026</date></edition>
+				<funder>Österreichische Akademie der Wissenschaften</funder>
+				<funder>Wissenschafts- und Forschungsförderung der Stadt Wien</funder>
+				<funder>Jubiläumsfonds der Österreichischen Nationalbank</funder>
 			</editionStmt>
 			<publicationStmt>
 				<publisher>Austrian Centre for Digital Humanities, Österreichische Akademie der Wissenschaften</publisher>
@@ -31,9 +35,12 @@
 				<pubPlace>Wien</pubPlace>
 				<date when="2026">2026</date>
 				<availability status="free">
-					<licence target="https://creativecommons.org/licenses/by/4.0/"/>
+					<licence target="https://creativecommons.org/licenses/by-sa/4.0/"/>
 				</availability>
 			</publicationStmt>
+			<notesStmt>
+				<note>Aktualisierung der ersten, vollständig digitalisierte, Ausgabe von <date when="2015">2015</date></note>
+			</notesStmt>
 			<sourceDesc>
 				<p>Digital erstellt. Die Quellenangaben zu den einzelnen Texten finden sich im teiHeader des jeweiligen TEI-Dokuments.</p>
 			</sourceDesc>
@@ -280,7 +287,7 @@
 							<category xml:id="VAFINPPER">
 								<catDesc>VAFINPPER</catDesc>
 							</category>
-							<category xml:id="VMFINPPER">
+							<category xml:id="VMFINPPER" >
 								<catDesc>VMFINPPER</catDesc>
 							</category>
 							<category xml:id="VVFINPPER">

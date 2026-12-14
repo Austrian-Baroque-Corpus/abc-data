@@ -1,29 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="schema/abacus.rnc" type="application/relax-ng-compact-syntax"?>
+<?xml-model href="../schema/abacus.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/abacus.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
    <teiHeader>
       <fileDesc>
          <titleStmt>
-            <title>Mercks Wienn, digitale Ausgabe</title>
+            <title type="main" level="a">Mercks Wienn, digitale Ausgabe</title>
+            <title level="m">ABaC:us – Austrian Baroque Corpus</title>
             <author>Abraham â Sancta Clara</author>
             <respStmt>
-               <resp>herausgegeben von</resp>
+               <resp xml:lang="de">herausgegeben von</resp>
                <name>Ulrike Czeitschner</name>
                <name>Claudia Resch</name>
             </respStmt>
             <respStmt>
-               <resp>unter Mitarbeit von</resp>
+               <resp xml:lang="de">unter Mitarbeit von</resp>
                <name>Barbara Krautgartner</name>
                <name>Eva Wohlfarter</name>
+               <name>Daniel Elsner</name>
+               <name>Christian Lendl</name>
             </respStmt>
             <respStmt>
-            <resp>Datenaktualisierung im Zuge der Neuauflage <date when="2026">2026</date></resp>
-                  <name>Christian Lendl</name>
+               <resp xml:lang="de">Datenaktualisierung im Zuge der Neuauflage <date when="2026">2026</date></resp>
+               <name>Christian Lendl</name>
             </respStmt>
          </titleStmt>
          <editionStmt>
             <edition>Vollständig digitalisierte Ausgabe <date when="2015">2015</date>, letzte Aktualisierung <date when="2026">2026</date></edition>
-            <funder>Institut für Corpuslinguistik und Texttechnologie</funder>
+            <funder>Österreichische Akademie der Wissenschaften</funder>
             <funder>Wissenschafts- und Forschungsförderung der Stadt Wien</funder>
             <funder>Jubiläumsfonds der Österreichische Nationalbank</funder>
          </editionStmt>
@@ -45,7 +49,7 @@
             <idno type="cr-xq-mets">abacus.1</idno>
          </publicationStmt>
          <notesStmt>
-            <note/>
+            <note>Aktualisierung der ersten, vollständig digitalisierten Ausgabe von <date when="2015">2015</date></note>
          </notesStmt>
          <sourceDesc>
             <bibl type="short">Abraham â Sancta Clara: Mercks Wienn. Wien, 1680.</bibl>

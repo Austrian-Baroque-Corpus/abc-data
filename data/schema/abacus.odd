@@ -3,11 +3,8 @@
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title level="a">TEI-Anpassung</title>
+                <title level="a">ABaC:us TEI-Anpassung</title>
                 <title level="m">ABaC:us – Austrian Baroque Corpus</title>
-                <author>
-                    <name xml:id="cr">Claudia Resch</name>
-                </author>
                 <editor>
                     <name xml:id="uc">Ulrike Czeitschner</name>
                 </editor>
@@ -17,19 +14,24 @@
                 </respStmt>
             </titleStmt>
             <editionStmt>
-                <edition>Revidierte Neuauflage (2026)</edition>
+                <edition>Revidierte Neuauflage <date when="2026">2026</date></edition>
+                <funder>Österreichische Akademie der Wissenschaften</funder>
+                <funder>Jubiläumsfonds der Österreichischen Nationalbank</funder>
             </editionStmt>
             <publicationStmt>
-                <publisher>Austrian Centre for Digital Humanities, Austrian Academy of Sciences</publisher>
+                <publisher>Austrian Centre for Digital Humanities, Österreichische Akademie der Wissenschaften</publisher>
                 <address>
                     <addrLine>Bäckerstraße 13</addrLine>
                     <addrLine>1010 Wien</addrLine>
                 </address>
                 <pubPlace>Wien</pubPlace>
                 <date when="2026">2026</date>
+                <availability status="free">
+                    <licence target="https://creativecommons.org/licenses/by/4.0/"/>
+                </availability>
             </publicationStmt>
             <notesStmt>
-                <note type="ns">http://acdh.oeaw.ac.at/abacus</note>
+                <note>Aktualisierung der ersten, vollständig digitalisierten Ausgabe von <date when="2015">2015</date></note>
             </notesStmt>
             <sourceDesc>
                 <p>Digital erstellt.</p>
@@ -59,6 +61,9 @@
                     <item>Einbindung der Elemente des gaiji-Moduls zu whitelist geändert (die meisten der ausgeschlossenen Elemente sind in der aktuellen TEI-Version nicht mehr vorhanden)</item>
                     <item>Attribute im xml-namespace global erlaubt</item>
                 </list>
+            </change>
+            <change when="2025-11-26" who="#ds" status="released">
+                <p>Einleitung ergänzt</p>
             </change>
         </revisionDesc>
     </teiHeader>
@@ -326,7 +331,7 @@
                                     </valItem>
                                     <valItem ident="corpusIndex">
                                         <desc>Textblock enthält einen digital generierten, corpus-weiten Index</desc>
-                                        <remarks><p>nicht zu verwechseln mit einem bereits in der Quellen vorhandenen Index/Register</p></remarks>
+                                        <remarks ident="corpusIndexRemarks"><p>nicht zu verwechseln mit einem bereits in der Quellen vorhandenen Index/Register</p></remarks>
                                     </valItem>
                                 </valList>
                             </attDef>
@@ -412,7 +417,7 @@
                                     </valItem>
                                     <valItem ident="corpusIndex">
                                         <desc>corpusweiter, digital erstellter Index</desc>
-                                        <remarks><p>nicht zu verwechseln mit einem bereits in der Quellen vorhandenen Index/Register</p></remarks>
+                                        <remarks ident="corpusIndexRemarks"><p>nicht zu verwechseln mit einem bereits in der Quellen vorhandenen Index/Register</p></remarks>
                                     </valItem>
                                 </valList>
                             </attDef>
@@ -520,7 +525,7 @@
                         <constraintSpec ident="persName-index-consistency" mode="add" scheme="schematron">
                             <constraint>
                                 <s:rule context="tei:persName[ancestor::tei:text/@type='book'][@key]">
-                                    <s:let name="pathToPersonIndex" value="'../index/output/abacus-index_persnames.xml'"/>
+                                    <s:let name="pathToPersonIndex" value="'../index/abacus-index_persnames.xml'"/>
                                     <s:let name="personIndex" value="doc($pathToPersonIndex)"/>
                                     <s:let name="persNameTypes" value="$personIndex//tei:listPerson/@type"/>
                                     <s:let name="instanceKey" value="@key"/>
@@ -638,7 +643,7 @@
                         <constraintSpec ident="placeName-index-consistency" mode="add" scheme="schematron">
                             <constraint>
                                 <s:rule context="tei:placeName[ancestor::tei:text/@type='book'][@key]">
-                                    <s:let name="pathToPlaceIndex" value="'../index/output/abacus-index_placenames.xml'"/>
+                                    <s:let name="pathToPlaceIndex" value="'../index/abacus-index_placenames.xml'"/>
                                     <s:let name="placeIndex" value="doc($pathToPlaceIndex)"/>
                                     <s:let name="placeNameTypes" value="$placeIndex//tei:listPlace/@type"/>
                                     <s:let name="instanceKey" value="@key"/>
